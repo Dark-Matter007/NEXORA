@@ -1,0 +1,37 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Backend
+backend/target/
+backend/.env
+backend/src/main/resources/application-local.yml
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Local database and uploads
+data/
+storage/
+uploads/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Temporary
+tmp/
+temp/
